@@ -1,0 +1,8 @@
+===== REPORTE DE RENDIMIENTO =====
+
+Estructura           Tiempo Promedio (ns) Memoria (bytes)      Complejidad    
+--------------------------------------------------------------------------
+Lista Enlazada       30150684             240135600            O(n)           
+Arbol Binario        1723                 -11714088            O(log n)*      
+Tabla Hash           372                  373875552            O(1)           
+Arreglo Ordenado     2885                 41943328             O(log n)       
